@@ -1,6 +1,6 @@
 """Download every pro game's draft (picks, bans, roles, winner, patch) from Leaguepedia's Cargo API.
 
-Usage:  python crawl.py 2025 drafts_2025.csv
+Usage:  lol-crawl <year> data/raw/drafts_<year>.csv
 
 No API key needed. Leaguepedia rate-limits anonymous queries (we hit it a few times
 for a full year), so the script backs off and retries. A full year is ~12,500 games
