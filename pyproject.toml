@@ -1,0 +1,28 @@
+# Build system
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+# Project
+
+[project]
+name = "lol-draft"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32",
+    "pandas>=3.0",
+    "scikit-learn>=1.8",
+    "matplotlib>=3.10",
+]
+
+[project.optional-dependencies]
+dev = ["jupyter"]
+
+[project.scripts]
+lol-crawl = "lol_draft.dataset:main"
+
+# Extra tools
+
+[tool.setuptools]
+packages = ["lol_draft"]
