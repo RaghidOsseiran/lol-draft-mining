@@ -21,15 +21,17 @@ pip install -e ".[dev]"
 
 ## Reproduce the data
 
-The crawler pulls 2025 pro drafts from Leaguepedia's Cargo API. It takes about 5–10 minutes and is rate-limited, so run it once:
+The crawler pulls one year of pro drafts from Leaguepedia's Cargo API. It takes about 5–10 minutes and is rate-limited, so run it once:
 
 ```bash
-lol-crawl 2025 data/raw/drafts_2025.csv
+lol-crawl <year> data/raw/drafts_<year>.csv   # e.g. lol-crawl 2026 data/raw/drafts_2026.csv
 ```
 
 `data/raw/` is the crawler's immutable output: it is never edited by hand. Cleaning writes to `data/interim/` and `data/processed/`.
 
 ## Project structure
+
+The layout is a lighter version of [Cookiecutter Data Science](https://cookiecutter-data-science.drivendata.org/).
 
 ```text
 .
@@ -52,3 +54,10 @@ lol-crawl 2025 data/raw/drafts_2025.csv
 ## Design decisions
 
 See [docs/decisions.md](docs/decisions.md).
+
+## Credits
+
+- Match and draft data: [Leaguepedia](https://lol.fandom.com/), licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- Project layout adapted from [Cookiecutter Data Science](https://cookiecutter-data-science.drivendata.org/) (DrivenData).
+
+lol-draft-mining isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.

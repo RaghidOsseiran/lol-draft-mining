@@ -21,6 +21,8 @@ dev = ["jupyter"]
 
 [project.scripts]
 lol-crawl = "lol_draft.dataset:main"
+lol-meta = "lol_draft.metadata:main"
+lol-clean = "lol_draft.clean:main"
 
 # Extra tools
 
